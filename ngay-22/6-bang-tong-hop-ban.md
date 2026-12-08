@@ -2,12 +2,12 @@
 
 > Điền theo [Bài tập 2](../docs/06-table-pattern.md). Cả bàn chốt chung hai phần: **A** tổng hợp theo ngành, **B** kết luận bốn câu hỏi rút ra từ phần A. **Mỗi người** chép cả hai phần vào file này trong repo của mình.
 
-- Bàn số: Bàn không được đánh số, theo bảng tổng hợp của Nguyễn Huy Tấn.
+- Bàn số: Bàn số 2 phía cửa trái, theo bảng tổng hợp của Nguyễn Huy Tấn.
 - Thành viên và ngành: Đỗ Thanh Mai — Y tế / symptom checker / health assistant, Nguyễn Huy Tấn — Y tế / symptom checker / health assistant, Vũ Gia Linh — HR / tuyển dụng, Nguyễn Hoàng Huy — Giáo dục / AI tutor.
 
 Tổng hợp từ case 1 của Mai, case 1 của Tấn và nội dung về HR, Giáo dục trong [bảng tổng hợp do Nguyễn Huy Tấn đăng](https://github.com/Besoi2004/K5-Track1-Day22-2A202603925-NguyenHuyTan-AI-Ethics-Safety-Responsible-AI-Law/blob/9fbfc055a8ebbe81602e2506873e8740add5f96b/ngay-22/6-bang-tong-hop-ban.md). Các kết luận dưới đây xét case 1 của từng người.
 
-Phần HR và Giáo dục đã đối chiếu tên vụ việc với [EEOC về iTutorGroup](https://www.eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit) và [Ofqual về chuẩn hóa điểm](https://www.gov.uk/government/publications/evaluation-of-centre-assessment-grades-and-grading-gaps-in-summer-2020/grading-gaps-in-summer-2020-who-was-affected-by-differences-between-centre-assessment-grades-and-calculated-grades). Bảng trên repo của Tấn liệt kê Tấn, Linh và Huy. Bản ghép có thêm case của Mai đang chờ xác nhận của cả bàn.
+Phần HR và Giáo dục đã đối chiếu tên vụ việc với [EEOC về iTutorGroup](https://www.eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit) và [Ofqual về chuẩn hóa điểm](https://www.gov.uk/government/publications/evaluation-of-centre-assessment-grades-and-grading-gaps-in-summer-2020/grading-gaps-in-summer-2020-who-was-affected-by-differences-between-centre-assessment-grades-and-calculated-grades). Bảng trên repo của Tấn liệt kê Tấn, Linh và Huy. 
 
 ## A · Tổng hợp theo ngành
 

@@ -1,4 +1,4 @@
-# 3 · Case study 1 — <!-- Điền tên case -->
+# 3 · Case study 1 — Thiên lệch trong thuật toán ưu tiên chăm sóc của Optum
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Thuật toán chấm điểm rủi ro dùng để chọn bệnh nhân vào chương trình quản lý chăm sóc. Bài nghiên cứu mô tả công cụ [1]. Phiên điều trần của Ủy ban Tài chính Thượng viện Hoa Kỳ xác định đơn vị phát triển là Optum, thuộc UnitedHealth Group [2]. |
+| 2. Thời gian, địa điểm / bối cảnh | Nghiên cứu sử dụng dữ liệu bệnh nhân chăm sóc ban đầu thuộc các hợp đồng dựa trên rủi ro tại một bệnh viện đại học lớn ở Hoa Kỳ, giai đoạn 2013–2015. Bài báo công bố ngày 25/10/2019 [1]. |
+| 3. AI được dùng để làm gì | Thuật toán dùng dữ liệu yêu cầu thanh toán bảo hiểm để dự báo chi phí y tế tương lai. Hệ thống chăm sóc dùng điểm từ mô hình để chọn người có thể cần hỗ trợ thêm. Người có điểm vượt phân vị 97 được tự động xác định để đưa vào chương trình [1]. |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Đã quan sát:** ở cùng mức điểm rủi ro, bệnh nhân da đen có gánh nặng bệnh cao hơn bệnh nhân da trắng. Trong mẫu nghiên cứu, ở cùng mức bệnh, chi phí y tế của bệnh nhân da đen thấp hơn. Dùng chi phí làm đại diện cho nhu cầu chăm sóc vì thế làm sai lệch việc ưu tiên [1]. **Nguy cơ:** người cần hỗ trợ có thể bị bỏ qua ở bước tự động ưu tiên. |
+| 5. Số liệu có nguồn | **6.079 bệnh nhân tự nhận là da đen và 43.539 bệnh nhân tự nhận là da trắng, không kèm nhóm chủng tộc hoặc sắc tộc khác**, trong mẫu chính giai đoạn 2013–2015 (Bảng 1) [1]. <br> **26,3%** là mức chênh lệch số bệnh mạn tính đang mắc tại phân vị điểm rủi ro 97, trung bình **4,8 bệnh** ở bệnh nhân da đen so với **3,8 bệnh** ở bệnh nhân da trắng (Hình 1A) [1]. <br> **17,7%** là tỷ trọng bệnh nhân da đen trong nhóm được tự động xác định để vào chương trình theo điểm gốc tại ngưỡng này. **46,5%** là tỷ trọng trong mô phỏng của nhóm nghiên cứu khi loại bỏ chênh lệch về nhu cầu sức khỏe tại ngưỡng (Hình 1B) [1]. |
+| 6. Nguồn | [1] Ziad Obermeyer, Brian Powers, Christine Vogeli và Sendhil Mullainathan, *Dissecting racial bias in an algorithm used to manage the health of populations* · *Science* · 25/10/2019 · [Toàn văn bài nghiên cứu lưu tại FTC](https://www.ftc.gov/system/files/documents/public_events/1548288/privacycon-2020-ziad_obermeyer.pdf). <br> [2] *Wyden Statement at Finance Committee Hearing on AI in Health Care* · U.S. Senate Committee on Finance · 08/02/2024 · [Phát biểu tại phiên điều trần](https://www.finance.senate.gov/ranking-members-news/wyden-statement-at-finance-committee-hearing-on-ai-in-health-care/). |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** điểm dự báo chi phí xếp bệnh nhân da đen và da trắng có gánh nặng bệnh khác nhau vào cùng mức ưu tiên. Tỷ trọng cao hơn ở Hình 1B là kết quả mô phỏng [1]. <br> **Nhận định của tôi:** trước khi dùng điểm để quyết định ai cần hỗ trợ, bệnh viện nên đối chiếu với chỉ số lâm sàng và kiểm tra chênh lệch giữa các nhóm. <br> **Chưa có bằng chứng:** nghiên cứu không cho biết có bao nhiêu người bị biến chứng do không được ưu tiên hoặc mức chênh lệch đó có được khắc phục khi triển khai thực tế hay chưa [1]. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Trong kỳ tuyển vào chương trình, hệ thống áp ngưỡng điểm để tự động đưa bệnh nhân vào danh sách ưu tiên nhận thêm hỗ trợ. Người có nhu cầu cao nhưng điểm thấp có thể bị bỏ qua ở chính bước này [1]. |
+| 2. Stakeholder bị ảnh hưởng | Bệnh nhân da đen có nhu cầu chăm sóc cao, bệnh nhân da trắng được chấm theo cùng thang điểm, bác sĩ và đội điều phối dùng danh sách ưu tiên. Người thân chăm sóc bệnh nhân tại nhà cũng có thể bị ảnh hưởng dù không dùng hệ thống. |
+| 3. Failure mode | **Thiên lệch (bias / fairness).** Tại cùng mức điểm, bệnh nhân da đen có nhiều bệnh mạn tính đang mắc hơn bệnh nhân da trắng. Điểm vì vậy phản ánh khác nhau về nhu cầu chăm sóc giữa hai nhóm [1]. |
+| 4. Layer bắt đầu lỗi | **Model, ở khâu chọn mục tiêu dự báo.** Nghiên cứu cho thấy mô hình được huấn luyện để dự báo chi phí y tế. Ở cùng mức bệnh, chi phí quan sát được của bệnh nhân da đen thấp hơn, nên dùng dự báo chi phí để ưu tiên chăm sóc làm nhu cầu của nhóm này dễ bị đánh giá thấp [1]. |
+| 5. Harm xảy ra là gì? | **Bệnh nhân da đen:** đã quan sát thấy bất lợi trong bước xét ưu tiên tự động. Một số người có nhu cầu cao có nguy cơ bỏ lỡ cơ hội nhận thêm hỗ trợ. <br> **Bệnh nhân da trắng:** theo mô phỏng, cách xếp hạng có thể ưu tiên một số người ít bệnh hơn. Nghiên cứu không ghi nhận tổn hại trực tiếp đối với nhóm này. <br> **Bác sĩ và đội điều phối:** có nguy cơ nhận danh sách phản ánh sai mức độ cần hỗ trợ và phân bổ sai nguồn lực. <br> **Người thân:** có thể phải gánh thêm việc chăm sóc tại nhà nếu bệnh nhân bỏ lỡ hỗ trợ. Bài nghiên cứu chưa đo hệ quả này [1]. |
+| 6. Harm lens | **Opportunity loss (mất cơ hội):** cơ hội được ưu tiên quản lý chăm sóc và tiếp cận nguồn hỗ trợ bổ sung bị thu hẹp. |
+| 7. Severity | **Cao** đối với cơ hội tiếp cận chăm sóc. Tại ngưỡng tự động ưu tiên, bệnh nhân da đen có số bệnh mạn tính đang mắc cao hơn 26,3% so với bệnh nhân da trắng ở cùng mức điểm. Chênh lệch này ảnh hưởng đến một chương trình dành cho người có nhu cầu chăm sóc phức tạp [1]. |
+| 8. Scale | Chênh lệch được đo trong mẫu chính gồm 6.079 bệnh nhân da đen và 43.539 bệnh nhân da trắng tại một bệnh viện. Bệnh nhân da đen chiếm 17,7% nhóm được tự động xác định theo điểm gốc, so với 46,5% trong mô phỏng. Đây là quy mô mẫu và tỷ trọng trong nhóm được chọn. Số người thực sự bỏ lỡ hỗ trợ chưa được xác định [1]. |
+| 9. Probability | Chưa đủ dữ liệu để đánh giá |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | Mức **Cao** dựa trên nhu cầu chăm sóc của nhóm có gánh nặng bệnh cao ở ngưỡng ưu tiên, còn **Scale** giới hạn trong dữ liệu và mô phỏng của bệnh viện nghiên cứu. Tỷ trọng 17,7% và 46,5% mô tả thành phần nhóm được chọn theo hai cách xếp hạng. Để tính **Probability**, cần biết bao nhiêu người thực sự cần hỗ trợ bị bỏ qua trên tổng số người có nhu cầu. Để tính **Frequency**, cần số lượt bỏ qua theo từng kỳ xét [1]. |

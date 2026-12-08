@@ -7,6 +7,8 @@
 
 Tổng hợp từ case 1 của Mai, case 1 của Tấn và nội dung về HR, Giáo dục trong [bảng tổng hợp do Nguyễn Huy Tấn đăng](https://github.com/Besoi2004/K5-Track1-Day22-2A202603925-NguyenHuyTan-AI-Ethics-Safety-Responsible-AI-Law/blob/9fbfc055a8ebbe81602e2506873e8740add5f96b/ngay-22/6-bang-tong-hop-ban.md). Các kết luận dưới đây xét case 1 của từng người.
 
+Phần HR và Giáo dục đã đối chiếu tên vụ việc với [EEOC về iTutorGroup](https://www.eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit) và [Ofqual về chuẩn hóa điểm](https://www.gov.uk/government/publications/evaluation-of-centre-assessment-grades-and-grading-gaps-in-summer-2020/grading-gaps-in-summer-2020-who-was-affected-by-differences-between-centre-assessment-grades-and-calculated-grades). Bảng trên repo của Tấn liệt kê Tấn, Linh và Huy. Bản ghép có thêm case của Mai đang chờ xác nhận của cả bàn.
+
 ## A · Tổng hợp theo ngành
 
 Mỗi ngành trong bàn một dòng; hai người cùng ngành thì gộp chung một dòng. Thêm hoặc xóa dòng cho vừa số ngành.
